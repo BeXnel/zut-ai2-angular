@@ -14,7 +14,6 @@ export class PersonLs {
     const data = localStorage.getItem(this.KEY);
     let people: Person[] = [];
     // if anything was fetched, parse using JSON.parse() and assign to people
-    console.log('data from localstorage: ', data);
     if (data) {
       people = JSON.parse(data);
     }
