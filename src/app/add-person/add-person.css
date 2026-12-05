@@ -1,0 +1,74 @@
+.add-person-container {
+    max-width: 40rem;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+.add-person-container h2 {
+    margin: 0 0 1.5rem;
+    color: #2a4d14;
+}
+
+form {
+    padding: 1.5rem;
+    background-color: #f7faf2;
+    border: 1px solid #c5e09a;
+    border-radius: 4px;
+}
+
+fieldset {
+    margin: 0 0 1.25rem;
+    padding: 1rem 0 0;
+    border: none;
+    border-top: 1px solid #c5e09a;
+}
+
+fieldset:first-of-type {
+    padding-top: 0;
+    border-top: none;
+}
+
+legend {
+    padding: 0;
+    font-weight: bold;
+    color: #2a4d14;
+}
+
+label {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: 0.4rem 1rem;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    color: #555;
+    font-weight: bold;
+}
+
+input {
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #c5e09a;
+    border-radius: 4px;
+    font: inherit;
+    background-color: #fff;
+}
+
+input:focus {
+    outline: 2px solid #91db3d;
+    outline-offset: 1px;
+}
+
+button[type="submit"] {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.25rem;
+    border: 1px solid #3d7a1f;
+    border-radius: 4px;
+    background-color: #91db3d;
+    color: #2a4d14;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #e6ff55;
+}

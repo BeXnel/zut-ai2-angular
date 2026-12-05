@@ -1,0 +1,12 @@
+header {
+    background-color: #e6ff55;
+    padding: 1rem;
+}
+
+footer {
+    background-color: #91db3d;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
