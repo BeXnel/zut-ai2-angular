@@ -1,1 +1,20 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+    background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55757");
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #e6ff55;
+    padding: 1rem;
+}
+
+footer {
+    background-color: #91db3d;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

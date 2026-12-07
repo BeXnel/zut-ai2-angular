@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "title": "First Task",
+      "deadline": "2030-01-01",
+      "completed": true,
+      "archived": true,
+      "id": "MyEs4F-I8y0"
+    },
+    {
+      "title": "Nowe zadanie",
+      "deadline": "2026-12-15",
+      "completed": true,
+      "archived": true,
+      "id": "VUHaml5aDgg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
